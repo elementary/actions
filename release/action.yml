@@ -5,6 +5,12 @@ inputs:
     description: 'the name of the stable release branch'
     required: false
     default: 'stable'
+  mastodon_url:
+    description: 'Mastodon instance URL to post to ie https://mastodon.social'
+    required: false
+  mastodon_token:
+    description: 'App access token for posting to a Mastodon account'
+    required: false
 runs:
   using: 'docker'
   image: 'Dockerfile'
